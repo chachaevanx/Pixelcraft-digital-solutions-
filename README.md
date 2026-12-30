@@ -1,27 +1,17 @@
-# PixelCraft Digital Solutions — Full website package
+# PixelCraft Multi-page Website
 
-## Upload to GitHub Pages
+## Pages
+- `index.html` — cover page only; visitors see the cover until they choose Explore or Get Started.
+- `services.html` — six service categories.
+- Individual service pages — one page per service.
+- `demos.html` — existing interactive sample portfolio and dashboards.
+- `contact.html` — direct WhatsApp contact.
+
+## Publish on GitHub Pages
 1. Download and extract this ZIP.
-2. Open https://github.com/chachaevx/Pixelcraft-
-3. In the repository root, choose **Add file → Upload files**.
-4. Upload `index.html` and the complete `assets` folder. Keep `assets/pixelcraft-hero.png` inside the `assets` folder.
-5. Commit the files to the `main` branch.
-6. Open **Settings → Pages**.
-7. Set **Deploy from a branch**, branch `main`, folder `/(root)`, then Save.
-8. Wait for GitHub Pages to publish at https://chachaevx.github.io/Pixelcraft-/
+2. Open the PixelCraft GitHub repository.
+3. Upload all files and folders from this package into the repository root (not the ZIP itself).
+4. Replace existing files when GitHub asks, then commit to the `main` branch.
+5. Open Settings → Pages and confirm deployment from `main` and `/(root)`.
 
-## Included
-- Premium dark-navy / electric-blue / green / gold PixelCraft visual identity
-- Generated PixelCraft hero artwork and cropped visual in `assets/`
-- Responsive navigation and sections: Home, About, Services, Portfolio, Dashboards, Pricing, Contact
-- Six project showcases: e-commerce, corporate, POS/inventory, school management, restaurant ordering, real estate
-- Public interactive dashboard gallery: company overview, e-commerce, POS, school, restaurant, property and client project portal
-- WhatsApp enquiry links using +254 799 446 312
-- Sample dashboard interactions: product cart, POS stock sales, student search, restaurant order builder and property filter
-
-## Important implementation notes
-- Public dashboard gallery is demonstration-only and uses fictional/sample data.
-- This static package does not include real customer accounts, a live database, server-side processing, or online payments.
-- Do not collect sensitive customer information in this static demo. Payment processing must be added later through a payment provider with server-side verification and secure backend endpoints.
-- Some portfolio photographs load from Unsplash and require an internet connection. The generated hero artwork is included locally.
-- The KSh 3,000 amount is a starting price indication; quote the final amount only after agreeing on project scope.
+The first page is intentionally a cover page. Services and demonstrations are reached only after selecting Explore/Get Started. All demo records are sample data; no real payments or customer database are connected.
