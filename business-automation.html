@@ -1,43 +1,438 @@
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#071b35">
+<meta name="description" content="PixelCraft business automation tools, Excel business workbooks, billing systems, inventory management and business reporting tools.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Business Automation | PixelCraft Digital Solutions</title>
+
 <style>
+:root{
+--navy:#071b35;--navy2:#041326;--blue:#1769df;
+--cyan:#20b9ff;--green:#0b9b72;--gold:#ffc928;
+--ink:#10233d;--muted:#64748b;--paper:#f3f7fc;
+--line:#dfe8f3;--white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:white}
+h1,h2,h3{font-family:Outfit,sans-serif;line-height:1.15}
+p{line-height:1.7;color:var(--muted)}
+a{text-decoration:none;color:inherit}
+.container{width:min(1150px,92%);margin:auto}
+.topline{background:#020d1c;color:#c5d6e9;padding:9px 0;font-size:12px}
+.topline .container{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.nav{position:sticky;top:0;z-index:20;background:#041326;color:white;border-bottom:1px solid #1769df}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:800 23px Outfit;color:white}
+.brand span{color:var(--cyan)}
+.brand small{display:block;font:800 9px "DM Sans";letter-spacing:3px;color:#cbdcf0}
+.navlinks{display:flex;gap:22px;font-size:13px;font-weight:800}
+.navlinks a:hover{color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:30px;background:linear-gradient(110deg,#1769df,#078ee9);color:white;font-weight:800;font-size:13px;border:0;cursor:pointer}
+.btn.green{background:linear-gradient(110deg,#087e5c,#0bba7f)}
+.btn.gold{background:linear-gradient(110deg,#ffce35,#f5a900);color:#071b35}
+.btn.light{background:#edf5ff;color:#1354a4;border:1px solid #c9ddf7}
+.hero{padding:75px 0;background:radial-gradient(circle at 80% 20%,#126bdb66,transparent 30%),linear-gradient(120deg,#020d1c,#071b35 60%,#082e5b);color:white;text-align:center}
+.eyebrow{color:#62d9bb;text-transform:uppercase;font-size:11px;font-weight:900;letter-spacing:2.5px}
+.hero h1{font-size:clamp(38px,6vw,65px);margin:16px 0}
+.hero h1 span{color:var(--cyan)}
+.hero p{max-width:750px;margin:0 auto 25px;color:#d9e8fa;font-size:17px}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.section{padding:65px 0}
+.soft{background:var(--paper)}
+.section-head{text-align:center;max-width:760px;margin:0 auto 35px}
+.section-head h2{font-size:clamp(29px,4vw,43px);color:var(--navy);margin:12px 0}
+.section-head p{margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:0 8px 28px #071b350c;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 35px #071b351b}
+.card-top{padding:23px 23px 10px}
+.icon{width:52px;height:52px;border-radius:15px;background:#eaf3ff;color:var(--blue);display:grid;place-items:center;font-size:27px;margin-bottom:15px}
+.card h3{font-size:21px;color:var(--navy);margin:0 0 10px}
+.card p{font-size:14px;margin:0 0 12px}
+.price{font:800 27px Outfit;color:var(--green);margin:10px 0}
+.price small{font:600 12px "DM Sans";color:var(--muted)}
+.card ul{padding-left:19px;margin:10px 0 20px;color:#52647b;font-size:13px;line-height:1.9}
+.card-bottom{padding:0 23px 23px;margin-top:auto}
+.card-bottom .btn{width:100%}
+.tag{display:inline-block;padding:6px 10px;background:#e5f7ef;color:#087653;border-radius:30px;font-size:10px;font-weight:900;margin-bottom:12px}
+.tag.blue{background:#eaf3ff;color:#1354a4}
+.tag.gold{background:#fff5d5;color:#8b6200}
+.notice{margin-top:25px;padding:18px;border:1px solid #f0d88b;border-radius:13px;background:#fff9e9;color:#73571a;font-size:13px;line-height:1.7}
+.how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.how{padding:20px;border:1px solid var(--line);border-radius:15px;background:white}
+.how b{font:800 28px Outfit;color:var(--blue)}
+.how h3{font-size:17px;color:var(--navy)}
+.how p{font-size:13px}
+.contact{background:linear-gradient(120deg,#041326,#082d59);color:white;text-align:center;padding:65px 0}
+.contact h2{font-size:35px}
+.contact p{color:#c5d8ec;max-width:650px;margin:0 auto 22px}
+.footer{background:#020d1c;color:#b7c9df;padding:25px 0;font-size:12px}
+.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.wa{position:fixed;right:15px;bottom:15px;background:#0b9b72;color:white;padding:13px 17px;border-radius:35px;font-weight:900;z-index:30;box-shadow:0 6px 22px #001b1588}
+@media(max-width:850px){
+.grid{grid-template-columns:repeat(2,1fr)}
+.how-grid{grid-template-columns:repeat(2,1fr)}
+.navlinks{gap:12px}
+}
+@media(max-width:580px){
+.grid,.how-grid{grid-template-columns:1fr}
+.navin{height:auto;min-height:68px;align-items:flex-start;padding:15px 0;gap:12px;flex-direction:column}
+.navlinks{flex-wrap:wrap;gap:13px;font-size:12px}
+.hero{padding:55px 0}
+.section{padding:48px 0}
+.topline .container{justify-content:center}
+}
+</style>
+</head>
 
-:root{--navy:#071b35;--navy2:#041326;--blue:#1769df;--cyan:#20b9ff;--green:#0b9b72;--gold:#ffc928;--ink:#10233d;--muted:#64748b;--paper:#f3f7fc;--line:#dfe8f3;--white:#fff;--shadow:0 18px 55px rgba(7,27,53,.14)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}h1,h2,h3,h4{font-family:Outfit,sans-serif;line-height:1.12;margin:0 0 14px}p{line-height:1.7;color:var(--muted)}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.container{width:min(1190px,92%);margin:auto}.topline{background:#020d1c;color:#b9cce2;font-size:12px;padding:8px 0}.topline .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.nav{height:78px;position:sticky;top:0;z-index:100;background:rgba(4,19,38,.96);backdrop-filter:blur(16px);border-bottom:1px solid rgba(58,164,255,.35);color:#fff}.navin{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;min-width:225px}.brand-mark{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font:800 27px Outfit;color:#fff;background:linear-gradient(145deg,#ffd34e,#1769df 55%,#20b9ff);box-shadow:0 0 22px #168dff88}.brand-name{font:800 22px Outfit;letter-spacing:.5px}.brand-name span{color:#20b9ff}.brand-sub{font-size:9px;letter-spacing:3px;color:#d8e8ff;font-weight:800;margin-top:-3px}.navlinks{display:flex;align-items:center;gap:20px;font-size:13px;font-weight:800}.navlinks a{opacity:.88}.navlinks a:hover,.navlinks a.active{color:#54c5ff;opacity:1}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 20px;border-radius:999px;background:linear-gradient(110deg,#1769df,#078ee9);border:1px solid #5acaff;color:white;font-weight:800;cursor:pointer;box-shadow:0 0 22px #087de966;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.green{background:linear-gradient(110deg,#087e5c,#0bba7f);border-color:#56e5b4;box-shadow:0 0 22px #0b9b7266}.btn.gold{background:linear-gradient(110deg,#ffce35,#f5a900);border-color:#ffe78b;color:#071b35;box-shadow:0 0 22px #ffca3566}.btn.ghost{background:transparent;border:1px solid #87b8e8;box-shadow:none;color:#fff}.menu{display:none;background:none;border:0;color:#fff;font-size:27px}.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 78% 20%,#126bdb55,transparent 30%),linear-gradient(120deg,#020d1c,#071b35 55%,#082e5b);color:#fff;padding:38px 0 25px}.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#8edaff 1px,transparent 1px),radial-gradient(#ffc928 1px,transparent 1px);background-size:45px 45px,83px 83px;background-position:0 0,20px 30px;opacity:.23;animation:stars 18s linear infinite}.hero:after{content:"";position:absolute;inset:auto -10% -200px -10%;height:320px;border-radius:50%;border-top:2px solid #24aaff88;box-shadow:0 -12px 35px #087de944;pointer-events:none}@keyframes stars{to{background-position:180px 90px,-120px 180px}}.hero-inner{position:relative;z-index:1}.hero-layout{display:grid;grid-template-columns:.92fr 1.08fr;gap:28px;align-items:center}.hero-copy{max-width:720px;padding:24px 0 20px}.script{font-family:Georgia,serif;font-style:italic;color:#fff;font-size:clamp(21px,3vw,32px);text-shadow:0 0 15px #7dcfff;margin-bottom:14px}.script:after{content:"";display:block;width:240px;height:3px;background:linear-gradient(90deg,var(--gold),transparent);margin-top:8px;box-shadow:0 0 12px var(--gold)}.hero h1{font-size:clamp(42px,6.4vw,76px);font-weight:800;letter-spacing:-1.8px;max-width:720px}.hero h1 span{color:#20b9ff;text-shadow:0 0 22px #078de988}.hero-copy>p{font-size:17px;color:#d9e8fa;max-width:640px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin:23px 0 15px}.offer{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--gold);border-radius:8px;color:#fff;font-weight:800;box-shadow:0 0 20px #ffc92855;background:#061a32cc}.offer b{color:var(--gold);font-size:20px}.hero-art{margin-top:0;border:1px solid #36baff88;border-radius:18px;overflow:hidden;box-shadow:0 0 35px #057fe955;position:relative}.hero-art img{display:block;width:100%;height:420px;max-height:490px;object-fit:cover;object-position:center 50%}.hero-art:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 35px #06172e88}.service-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:20px 0 4px}.service-chip{border:1px solid #149fff;border-radius:16px;background:linear-gradient(145deg,#09264b,#06162d);padding:15px 9px;text-align:center;color:white;box-shadow:0 0 15px #087de944;transition:.2s}.service-chip:hover{transform:translateY(-5px);box-shadow:0 0 24px #20b9ff77}.service-chip .sym{font-size:25px;color:#42c7ff;display:block;margin-bottom:7px}.service-chip strong{font-size:12px;line-height:1.3;display:block}.section{padding:82px 0}.section.dark{background:linear-gradient(130deg,#041326,#08264a);color:#fff}.section.soft{background:var(--paper)}.section-head{text-align:center;max-width:740px;margin:0 auto 40px}.eyebrow{color:var(--green);text-transform:uppercase;font-size:11px;font-weight:900;letter-spacing:2.7px;margin-bottom:12px}.section.dark .eyebrow{color:#62d9bb}.section-head h2{font-size:clamp(30px,4.2vw,46px);color:var(--navy)}.section.dark .section-head h2{color:#fff}.section-head p{margin:0 auto}.section.dark .section-head p{color:#bfd0e5}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service-card,.project-card,.price-card,.feature-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 28px #071b350b;transition:.24s}.service-card{padding:25px}.service-card:hover,.project-card:hover,.price-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.iconbox{width:50px;height:50px;border-radius:15px;background:#eaf3ff;color:var(--blue);display:grid;place-items:center;font-size:25px;margin-bottom:18px}.service-card h3,.project-card h3,.price-card h3{color:var(--navy);font-size:21px}.service-card p,.project-card p,.price-card p{font-size:14px}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project-card{overflow:hidden}.project-img{height:170px;background-size:cover;background-position:center;position:relative}.project-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#071b35aa,transparent 65%)}.project-img span{position:absolute;z-index:1;bottom:15px;left:17px;color:#fff;font:700 20px Outfit}.project-body{padding:20px}.project-body p{min-height:64px}.project-actions{display:flex;gap:9px;flex-wrap:wrap}.btn.small{font-size:12px;padding:10px 14px}.btn.light{background:#edf5ff;color:#1354a4;border:1px solid #c9ddf7;box-shadow:none}.dashboard-shell{display:grid;grid-template-columns:235px 1fr;min-height:540px;border:1px solid #cbd9e9;border-radius:22px;overflow:hidden;background:#f6f9fd;box-shadow:var(--shadow)}.dash-side{background:#071b35;color:#d9e7f8;padding:22px 14px}.dash-brand{font:800 18px Outfit;margin:0 8px 25px;color:#fff}.dash-brand span{color:#20b9ff}.dash-nav{display:grid;gap:7px}.dash-tab{width:100%;border:0;background:transparent;color:#b8cce3;text-align:left;padding:12px;border-radius:10px;cursor:pointer;font-weight:700;font-size:13px}.dash-tab:hover,.dash-tab.active{background:#1769df;color:#fff}.dash-main{padding:24px;min-width:0}.dash-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:22px}.dash-top h3{margin:0;color:#10233d}.demo-label{font-size:11px;color:#0b8a67;background:#dff7ee;padding:7px 10px;border-radius:30px;font-weight:900}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:18px}.metric{background:#fff;border:1px solid #e2eaf4;border-radius:14px;padding:15px;box-shadow:0 4px 14px #071b3508}.metric small{display:block;color:#728198;font-size:11px;font-weight:700}.metric strong{display:block;font:800 23px Outfit;color:#10233d;margin:7px 0}.metric em{font-style:normal;color:#0b9b72;font-size:11px;font-weight:800}.dash-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:15px}.dash-panel{background:#fff;border:1px solid #e2eaf4;border-radius:14px;padding:17px;min-width:0}.dash-panel h4{font-size:15px;color:#10233d}.bar-chart{height:165px;display:flex;align-items:end;gap:10px;padding:12px 5px 0;border-bottom:1px solid #e5edf5}.bar{flex:1;min-width:8px;border-radius:7px 7px 0 0;background:linear-gradient(0deg,#1769df,#3cc5ff);position:relative}.bar small{position:absolute;bottom:-23px;left:50%;transform:translateX(-50%);font-size:10px;color:#73839a}.dash-list{display:grid;gap:11px}.dash-row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #edf1f6;padding:8px 0;font-size:12px}.dash-row:last-child{border:0}.pill{padding:4px 8px;border-radius:30px;background:#e6f7f0;color:#087653;font-size:10px;font-weight:900;white-space:nowrap}.dash-table{width:100%;border-collapse:collapse;font-size:12px}.dash-table th,.dash-table td{text-align:left;padding:11px 8px;border-bottom:1px solid #edf1f6}.dash-table th{color:#73839a;font-size:10px;text-transform:uppercase}.dash-action{border:0;background:#eaf2ff;color:#1354a4;border-radius:8px;padding:7px 10px;font-size:11px;font-weight:800;cursor:pointer}.dash-form{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.dash-form input,.dash-form select{min-width:120px;flex:1;padding:10px;border:1px solid #dce5ef;border-radius:9px}.dash-note{font-size:11px;color:#7a8ba0;margin-top:12px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-art{min-height:350px;border-radius:24px;padding:30px;color:#fff;background:linear-gradient(135deg,#071b35aa,#1769df66),url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:end}.about-art strong{font:800 42px Outfit}.about-art p{color:#e4f1ff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:25px;background:#fff;border:1px solid var(--line);border-radius:18px}.step b{font:800 31px Outfit;color:var(--blue)}.step h3{margin-top:10px;color:var(--navy)}.step p{font-size:14px}.price-card{padding:27px}.price-card.featured{border:2px solid var(--blue);box-shadow:0 12px 38px #1769df20}.price{font:800 27px Outfit;color:var(--green);margin:12px 0}.price-card ul{padding-left:18px;color:#52647b;font-size:13px;line-height:2.1}.contact{background:linear-gradient(125deg,#041326,#082d59);color:white}.contact .section-head h2{color:#fff}.contact .section-head p{color:#c3d5e9}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px}.contact-box{padding:26px;border:1px solid #3c6b9b;border-radius:19px;background:#ffffff0b}.contact-box p{color:#c5d8ec}.contact-box label{display:block;font-size:12px;font-weight:800;margin:10px 0 5px}.field{width:100%;padding:12px;border-radius:10px;border:1px solid #d7e1ed;background:#fff;color:#10233d}.contact-box textarea{min-height:100px;resize:vertical}.footer{background:#020d1c;color:#b7c9df;padding:28px 0}.footerin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:12px}.wa-float{position:fixed;right:18px;bottom:18px;z-index:110;border-radius:40px;background:#0b9b72;color:white;padding:14px 18px;font-weight:900;box-shadow:0 8px 28px #001b1588;border:1px solid #65e2ba}.toast{position:fixed;bottom:80px;left:50%;transform:translate(-50%,15px);opacity:0;pointer-events:none;background:#071b35;color:#fff;padding:12px 18px;border-radius:10px;z-index:200;transition:.2s}.toast.show{opacity:1;transform:translate(-50%,0)}.hidden{display:none!important}
-@media(max-width:1000px){.hero-layout{grid-template-columns:1fr}.hero-art img{height:auto;max-height:420px}.navlinks{gap:12px;font-size:12px}.nav-cta{padding:11px 14px;font-size:12px}.service-strip{grid-template-columns:repeat(3,1fr)}.metric-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:780px){.nav{height:70px}.menu{display:block}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;padding:18px 5%;background:#041326;flex-direction:column;align-items:stretch;border-bottom:1px solid #1769df}.navlinks.open{display:flex}.navlinks a{padding:9px}.nav-cta{display:none}.brand{min-width:0}.brand-name{font-size:19px}.hero{padding-top:20px}.hero-art img{min-height:240px;object-fit:cover}.grid3,.project-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{grid-template-columns:1fr}.dashboard-shell{grid-template-columns:1fr}.dash-side{padding:12px}.dash-brand{margin:5px 8px 12px}.dash-nav{display:flex;overflow-x:auto}.dash-tab{white-space:nowrap;width:auto}.dash-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
-@media(max-width:540px){.topline .container{justify-content:center}.hero h1{font-size:43px}.hero-copy>p{font-size:15px}.grid3,.project-grid{grid-template-columns:1fr}.service-strip{grid-template-columns:repeat(2,1fr)}.section{padding:62px 0}.dash-main{padding:14px}.metric-grid{gap:8px}.metric{padding:11px}.metric strong{font-size:19px}.dash-table{font-size:10px}.dash-table th,.dash-table td{padding:8px 4px}.hero-art img{height:240px}.about-art{min-height:260px}.wa-float{right:10px;bottom:10px;padding:12px 14px;font-size:13px}}
+<body>
 
-.extra-page{min-height:70vh;padding:70px 0;background:linear-gradient(135deg,#f5f9ff,#fff)}
-.cover{min-height:calc(100vh - 112px);display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(circle at 75% 25%,#126bdb66,transparent 28%),linear-gradient(120deg,#020d1c,#071b35 55%,#082e5b);color:white;padding:42px 0}
-.cover:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#8edaff 1px,transparent 1px),radial-gradient(#ffc928 1px,transparent 1px);background-size:45px 45px,83px 83px;opacity:.25;animation:stars 18s linear infinite}
-.cover-inner{position:relative;z-index:1;width:min(1000px,92%);margin:auto}
-.cover h1{font-size:clamp(44px,8vw,86px);margin:14px 0;color:#fff}
-.cover h1 span{color:#20b9ff;text-shadow:0 0 22px #078de988}
-.cover p{color:#d9e8fa;font-size:clamp(16px,2vw,20px);max-width:720px;margin:0 auto 24px}
-.cover-art{max-width:780px;width:100%;height:clamp(180px,35vw,330px);object-fit:cover;object-position:center;border:1px solid #36baff88;border-radius:20px;box-shadow:0 0 35px #057fe955;margin:12px auto 26px;display:block}
-.page-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.service-page-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 28px #071b350b}
-.service-page-card h3{color:var(--navy)}
-.service-page-card .iconbox{font-size:27px}
-.detail-layout{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.detail-panel{background:white;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
-.detail-panel li{margin:10px 0;color:#42546c}
-.breadcrumb{font-size:13px;color:#64748b;margin-bottom:18px}
-.page-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-@media(max-width:850px){.page-grid{grid-template-columns:repeat(2,1fr)}.detail-layout{grid-template-columns:1fr}}
-@media(max-width:600px){.page-grid{grid-template-columns:1fr}.cover{min-height:calc(100vh - 100px)}.navlinks{display:none}}
-</style><title>Business Automation | PixelCraft</title><meta name=\"description\" content=\"Practical systems for sales, stock, bookings, records and business reporting.\"></head><body><div class="topline"><div class="container"><span>✦ Premium digital solutions for businesses across Kenya</span><span>WhatsApp: +254 799 446 312</span></div></div>
-<header class="nav"><div class="container navin">
-<a class="brand" href="index.html"><span class="brand-mark">P</span><span><span class="brand-name">PIXEL<span>CRAFT</span></span><span class="brand-sub">DIGITAL SOLUTIONS</span></span></a>
-<nav class="navlinks"><a href="index.html">Home</a><a href="services.html">Services</a><a href="demos.html">Demos</a><a href="contact.html">Contact</a></nav>
-<a class="nav-cta" href="services.html">Get Started →</a></div></header><main><section class="section extra-page"><div class="container">
-<div class="breadcrumb"><a href="index.html">Home</a> / <a href="services.html">Services</a> / Business Automation</div>
-<div class="detail-layout"><div><div class="eyebrow">PIXELCRAFT SERVICE</div><h1 style="font-size:clamp(36px,5vw,58px);color:var(--navy)">Business Automation</h1><p style="font-size:18px">Make everyday business operations easier to manage.</p><p>Practical systems for sales, stock, bookings, records and business reporting.</p><div class="page-actions"><a class="btn green" href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20am%20interested%20in%20Business%20Automation.%20Please%20share%20more%20details%20and%20a%20quotation." target="_blank" rel="noopener">Request This Service on WhatsApp</a><a class="btn light" href="demos.html#portfolio">Explore related examples</a></div></div>
-<div class="detail-panel"><div class="iconbox">▦</div><h2>What we can include</h2><ul><li>POS and sales recording</li><li>Inventory and stock tracking</li><li>Management dashboards and reports</li><li>Custom business workflows</li></ul><p><b>Starting point:</b> Website projects from KSh 3,000. Final pricing depends on the agreed scope and features.</p></div></div>
-</div></section></main><footer class="footer"><div class="container footerin"><span><b>PIXELCRAFT DIGITAL SOLUTIONS</b> · Your Business. Your Digital Future.</span><span>© 2026 PixelCraft. All rights reserved.</span></div></footer></body></html>
+<div class="topline">
+<div class="container">
+<span>✦ Practical Digital Solutions for Businesses Across Kenya</span>
+<span>WhatsApp: +254 799 446 312</span>
+</div>
+</div>
+
+<header class="nav">
+<div class="container navin">
+<a class="brand" href="index.html">
+PIXEL<span>CRAFT</span>
+<small>DIGITAL SOLUTIONS</small>
+</a>
+<nav class="navlinks">
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="demos.html">Demos</a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow">PIXELCRAFT BUSINESS AUTOMATION</div>
+<h1>Work Smarter.<br><span>Manage Better.</span></h1>
+<p>
+Affordable digital tools that help shops, small businesses,
+schools and organisations manage their daily operations.
+Choose downloadable Excel workbooks or request a complete
+business management system.
+</p>
+<div class="hero-actions">
+<a class="btn green" href="#excel-products">Explore Excel Tools</a>
+<a class="btn" href="#software-products">Explore Software Systems</a>
+</div>
+</div>
+</section>
+
+<section class="section soft" id="excel-products">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">AFFORDABLE DOWNLOADABLE PRODUCTS</div>
+<h2>Business Excel Tools</h2>
+<p>
+Ready-to-use Excel workbooks designed to simplify record keeping,
+calculations, sales, stock and business reporting.
+</p>
+</div>
+
+<div class="grid">
+
+<article class="card">
+<div class="card-top">
+<div class="icon">📒</div>
+<span class="tag">EXCEL WORKBOOK</span>
+<h3>Small Business Cashbook</h3>
+<p>Track business income, expenses and financial performance in one organised workbook.</p>
+<div class="price">KSh 1,000 <small>/ one-time</small></div>
+<ul>
+<li>Daily income records</li>
+<li>Expense tracking</li>
+<li>Automatic profit and loss calculations</li>
+<li>Monthly financial summaries</li>
+<li>Editable business information</li>
+<li>Sample records and instructions</li>
+</ul>
+</div>
+<div class="card-bottom">
+<a class="btn green" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20want%20to%20order%20the%20Small%20Business%20Cashbook%20Excel%20workbook%20for%20KSh%201%2C000.">
+Order for KSh 1,000
+</a>
+</div>
+</article>
+
+<article class="card">
+<div class="card-top">
+<div class="icon">📦</div>
+<span class="tag">EXCEL WORKBOOK</span>
+<h3>Stock & Inventory Tracker</h3>
+<p>Monitor products, purchases, sales and available stock without complicated software.</p>
+<div class="price">KSh 1,000 <small>/ one-time</small></div>
+<ul>
+<li>Product register</li>
+<li>Stock received and stock sold</li>
+<li>Automatic remaining stock</li>
+<li>Low-stock warning indicators</li>
+<li>Stock valuation summary</li>
+<li>Instructions and sample data</li>
+</ul>
+</div>
+<div class="card-bottom">
+<a class="btn green" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20want%20to%20order%20the%20Stock%20and%20Inventory%20Tracker%20Excel%20workbook%20for%20KSh%201%2C000.">
+Order for KSh 1,000
+</a>
+</div>
+</article>
+
+<article class="card">
+<div class="card-top">
+<div class="icon">📈</div>
+<span class="tag">EXCEL WORKBOOK</span>
+<h3>Sales & Profit Tracker</h3>
+<p>Record daily sales, costs and business performance with automatic calculations.</p>
+<div class="price">KSh 1,000 <small>/ one-time</small></div>
+<ul>
+<li>Daily sales records</li>
+<li>Product and quantity tracking</li>
+<li>Cost and revenue calculations</li>
+<li>Automatic gross profit calculations</li>
+<li>Daily and monthly summaries</li>
+<li>Printable reports</li>
+</ul>
+</div>
+<div class="card-bottom">
+<a class="btn green" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20want%20to%20order%20the%20Sales%20and%20Profit%20Tracker%20Excel%20workbook%20for%20KSh%201%2C000.">
+Order for KSh 1,000
+</a>
+</div>
+</article>
+
+<article class="card">
+<div class="card-top">
+<div class="icon">🧾</div>
+<span class="tag">EXCEL WORKBOOK</span>
+<h3>Billing & Invoice Generator</h3>
+<p>Create organised customer invoices and calculate totals and outstanding balances.</p>
+<div class="price">KSh 1,000 <small>/ one-time</small></div>
+<ul>
+<li>Customer information records</li>
+<li>Invoice number and date</li>
+<li>Automatic subtotal and totals</li>
+<li>Payment and balance tracking</li>
+<li>Printable invoice layout</li>
+<li>Editable business details</li>
+</ul>
+</div>
+<div class="card-bottom">
+<a class="btn green" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20want%20to%20order%20the%20Billing%20and%20Invoice%20Generator%20Excel%20workbook%20for%20KSh%201%2C000.">
+Order for KSh 1,000
+</a>
+</div>
+</article>
+
+<article class="card">
+<div class="card-top">
+<div class="icon">👥</div>
+<span class="tag">EXCEL WORKBOOK</span>
+<h3>Employee Payroll Tracker</h3>
+<p>Organise employee records, salaries, allowances and monthly payment summaries.</p>
+<div class="price">KSh 1,000 <small>/ one-time</small></div>
+<ul>
+<li>Employee details register</li>
+<li>Basic salary records</li>
+<li>Allowances and deductions fields</li>
+<li>Net salary calculations</li>
+<li>Monthly payroll summaries</li>
+<li>Printable payroll records</li>
+</ul>
+</div>
+<div class="card-bottom">
+<a class="btn green" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20want%20to%20order%20the%20Employee%20Payroll%20Tracker%20Excel%20workbook%20for%20KSh%201%2C000.">
+Order for KSh 1,000
+</a>
+</div>
+</article>
+
+</div>
+
+<div class="notice">
+<strong>Important:</strong> These are downloadable Excel products.
+They are being prepared and tested before delivery. Each order will
+be confirmed through WhatsApp. After payment verification, the
+customer will receive the actual Excel workbook and its instructions.
+Microsoft Excel or a compatible spreadsheet application is required.
+</div>
+</div>
+</section>
+
+<section class="section" id="software-products">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">COMPLETE BUSINESS SOFTWARE</div>
+<h2>Business Management Systems</h2>
+<p>
+For businesses that need more than spreadsheets, PixelCraft can
+develop dedicated systems with interactive screens and workflows.
+</p>
+</div>
+
+<div class="grid">
+
+<article class="card">
+<div class="card-top">
+<div class="icon">🖥️</div>
+<span class="tag blue">BUSINESS SOFTWARE</span>
+<h3>Billing & Invoicing System</h3>
+<p>A dedicated billing application for businesses that issue invoices and record customer payments.</p>
+<div class="price">Custom Quote</div>
+<ul>
+<li>Customer management</li>
+<li>Invoice and receipt generation</li>
+<li>Automatic totals and balances</li>
+<li>Payment records</li>
+<li>Printable invoices and receipts</li>
+<li>Sales and payment reports</li>
+</ul>
+</div>
+<div class="card-bottom">
+<a class="btn" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20am%20interested%20in%20the%20Billing%20and%20Invoicing%20Software.%20Please%20share%20the%20features%20and%20quotation.">
+Request Software Quotation
+</a>
+</div>
+</article>
+
+<article class="card">
+<div class="card-top">
+<div class="icon">🏪</div>
+<span class="tag blue">BUSINESS SOFTWARE</span>
+<h3>POS & Inventory Management</h3>
+<p>Manage sales and stock using a business-oriented point-of-sale system.</p>
+<div class="price">Custom Quote</div>
+<ul>
+<li>Product management</li>
+<li>Sales recording</li>
+<li>Stock updates</li>
+<li>Sales summaries</li>
+<li>Inventory reports</li>
+<li>Business dashboard</li>
+</ul>
+</div>
+<div class="card-bottom">
+<a class="btn" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20am%20interested%20in%20the%20POS%20and%20Inventory%20Management%20System.%20Please%20share%20the%20quotation.">
+Request Software Quotation
+</a>
+</div>
+</article>
+
+<article class="card">
+<div class="card-top">
+<div class="icon">⚙️</div>
+<span class="tag blue">CUSTOM SOLUTION</span>
+<h3>Custom Business Automation</h3>
+<p>Have a business process you want to automate? We can discuss a system built around your requirements.</p>
+<div class="price">Custom Quote</div>
+<ul>
+<li>Custom dashboards</li>
+<li>Business records</li>
+<li>Automated calculations</li>
+<li>Reports and summaries</li>
+<li>Workflow management</li>
+<li>Optional database integration</li>
+</ul>
+</div>
+<div class="card-bottom">
+<a class="btn" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20need%20a%20custom%20business%20automation%20system.%20I%20would%20like%20to%20discuss%20my%20requirements.">
+Discuss Your Project
+</a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="section soft">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">SIMPLE ORDER PROCESS</div>
+<h2>How Purchasing Works</h2>
+<p>Every downloadable product is supplied after the order and payment have been verified.</p>
+</div>
+
+<div class="how-grid">
+<div class="how">
+<b>01</b>
+<h3>Choose a Product</h3>
+<p>Explore the product details and select the workbook or software you need.</p>
+</div>
+<div class="how">
+<b>02</b>
+<h3>Send an Enquiry</h3>
+<p>Tap the order button to contact PixelCraft through WhatsApp.</p>
+</div>
+<div class="how">
+<b>03</b>
+<h3>Make Payment</h3>
+<p>Receive the payment instructions and submit your payment confirmation.</p>
+</div>
+<div class="how">
+<b>04</b>
+<h3>Receive Your Product</h3>
+<p>After verification, receive the actual downloadable files or agreed software delivery.</p>
+</div>
+</div>
+
+<div class="notice">
+<strong>Product requirements:</strong> Excel workbooks require Microsoft Excel
+or a compatible spreadsheet application. Dedicated software may require
+additional setup, hosting, a database or other services depending on the
+agreed project scope. These are explained before purchase.
+</div>
+</div>
+</section>
+
+<section class="contact">
+<div class="container">
+<div class="eyebrow">LET'S MAKE BUSINESS EASIER</div>
+<h2>Need Help Choosing a Tool?</h2>
+<p>
+Tell us about your business and the records or tasks you want to manage.
+PixelCraft can help you identify a suitable workbook or software solution.
+</p>
+<a class="btn green" target="_blank" rel="noopener"
+href="https://wa.me/254799446312?text=Hello%20PixelCraft%2C%20I%20need%20help%20choosing%20a%20business%20automation%20tool.">
+Chat with PixelCraft on WhatsApp
+</a>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="container footerin">
+<span><strong>PIXELCRAFT DIGITAL SOLUTIONS</strong> · Your Business. Your Digital Future.</span>
+<span>© 2026 PixelCraft. All rights reserved.</span>
+</div>
+</footer>
+
+<a class="wa" href="https://wa.me/254799446312" target="_blank" rel="noopener">☏ WhatsApp</a>
+
+</body>
+</html>
